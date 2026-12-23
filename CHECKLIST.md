@@ -7,3 +7,4 @@
 - [ ] Texts, doc comments and the owner label `fs-settings` (standard.rs, tests/suite.rs) still carry the old crate name: decide per place (program name vs crate name).
 - [ ] First landing: standard files done; manifest and CI callers still to add (first-landing step of the tool).
 - [ ] Switch wave: components (render, app, notification), starter (git tag pin to registry), fs-module-setting; no pointer crate, no re-export.
+- [ ] 23.12. The repo main holds one old commit (51ca80a, 17.11.): a broken snapshot of the crate fs-settings (workspace-inherited fields, no workspace root, git dependency on the old org). It is the born home of this crate; the first landing of the real crate replaces the snapshot and brings the standard files. Until then main has no green check, which is expected.
