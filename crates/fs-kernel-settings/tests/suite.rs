@@ -78,7 +78,7 @@ fn a4_conformance_not_in_normal_graph() {
         .args([
             "tree",
             "-p",
-            "fs-settings",
+            "fs-kernel-settings",
             "-e",
             "normal,build",
             "--prefix",
@@ -99,7 +99,7 @@ fn a4_conformance_not_in_normal_graph() {
     assert!(
         tree.lines()
             .next()
-            .is_some_and(|l| l.starts_with("fs-settings ")),
+            .is_some_and(|l| l.starts_with("fs-kernel-settings ")),
         "{tree}"
     );
     assert!(
