@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.17.0 (unreleased)
+## 0.17.0
 
 The crate `fs-settings` (components 0.16.0) continues here as `fs-kernel-settings`; the history is kept.
 
