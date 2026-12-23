@@ -1,0 +1,4 @@
+# The test fixtures are compared as text with line feeds; a Windows checkout must not turn them into CRLF.
+/crates/fs-kernel-settings/tests/data/*.toml text eol=lf
+/crates/fs-kernel-settings/catalog/*.toml text eol=lf
+/crates/fs-kernel-settings/catalog/*.json text eol=lf
