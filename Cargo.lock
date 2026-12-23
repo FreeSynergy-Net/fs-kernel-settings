@@ -373,34 +373,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "fs-components-mf2"
-version = "0.15.1"
-source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
-checksum = "7bb9018ebc519de435b02bf7f7678faa14f0d6fe5d5f58a2dfd66310d06677d1"
-dependencies = [
- "fs-components-words",
- "fs-types",
- "icu_calendar",
- "icu_datetime",
- "icu_locale",
- "icu_provider",
- "icu_provider_blob",
- "mf2",
- "mf2-catalog",
-]
-
-[[package]]
-name = "fs-components-words"
-version = "0.15.1"
-source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
-checksum = "0a86e83892fb78a41ce0449ab280009047fcd3d3cbcd3f7e0a8ac24d0e4552aa"
-dependencies = [
- "fs-types",
- "serde",
- "serde_json",
-]
-
-[[package]]
 name = "fs-conformance"
 version = "0.2.6"
 source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
@@ -450,6 +422,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "fs-kernel-mf2"
+version = "0.17.0"
+dependencies = [
+ "fs-kernel-types",
+ "fs-kernel-words",
+ "icu_calendar",
+ "icu_datetime",
+ "icu_locale",
+ "icu_provider",
+ "icu_provider_blob",
+ "mf2",
+ "mf2-catalog",
+]
+
+[[package]]
 name = "fs-kernel-registry"
 version = "0.8.6"
 source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
@@ -460,10 +447,10 @@ name = "fs-kernel-settings"
 version = "0.17.0"
 dependencies = [
  "async-trait",
- "fs-components-mf2",
  "fs-conformance",
  "fs-kernel-decision",
  "fs-kernel-interfaces",
+ "fs-kernel-mf2",
  "fs-kernel-registry",
  "fs-kernel-types",
  "fs-kernel-words",
