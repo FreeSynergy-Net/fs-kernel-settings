@@ -3,9 +3,11 @@
 //!
 //! Pattern: Characterization test of a [`Declares`] object.
 
-use fs_kernel_words::WEEK_START_CHOICES;
+use fs_kernel_settings::{
+    Declaration, Declares, GroupId, Kind, Pace, SettingKey, ShellSettings, Value,
+};
 use fs_kernel_types::{BasicValue, Language, TimeZoneName};
-use fs_kernel_settings::{Declaration, Declares, GroupId, Kind, Pace, SettingKey, ShellSettings, Value};
+use fs_kernel_words::WEEK_START_CHOICES;
 
 fn words(list: &[&str]) -> Vec<String> {
     list.iter().map(|w| (*w).to_owned()).collect()

@@ -6,11 +6,11 @@ pub mod write;
 use std::path::Path;
 use std::sync::Arc;
 
-use fs_kernel_types::coded::{Coded, ErrorCode, Param};
 use fs_kernel_settings::{
     Catalog, Declares, GroupId, Kind, MemoryStore, NoSystem, Owner, OwnerKind, ProgramName, Raw,
     STYLE, SettingCode, SettingKey, Settings, ShellSettings, Value,
 };
+use fs_kernel_types::coded::{Coded, ErrorCode, Param};
 
 pub fn s(x: &str) -> String {
     x.to_owned()
@@ -92,12 +92,9 @@ pub fn clock() -> fs_kernel_types::Utc {
     fs_kernel_types::Utc::from_millis(1_700_000_000_123)
 }
 
-
-
 pub fn tmp() -> tempfile::TempDir {
     tempfile::tempdir().unwrap()
 }
-
 
 pub fn put(path: &Path, text: &str) {
     std::fs::create_dir_all(path.parent().unwrap()).unwrap();
@@ -111,7 +108,6 @@ pub fn style() -> SettingKey {
 pub fn str_raw(v: &str) -> Raw {
     Raw::Str(v.to_owned())
 }
-
 
 /// The id of the named profile `n` of `s`.
 pub fn profile_id(s: &fs_kernel_settings::Settings, n: &str) -> u64 {

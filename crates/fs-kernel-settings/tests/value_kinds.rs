@@ -3,9 +3,11 @@
 //! Pattern: Value object (`DeclaredKind`) read through its trait (`ValueKind`).
 mod support;
 
+use fs_kernel_settings::{
+    CatalogFile, DeclaredKind, Declares, Kind, ProgramRule, ShellSettings, Value,
+};
 use fs_kernel_types::value_kind::{ValueKind, Written};
 use fs_kernel_types::{CheckedName, TypeProblem};
-use fs_kernel_settings::{CatalogFile, DeclaredKind, Declares, Kind, ProgramRule, ShellSettings, Value};
 use support::{name, text};
 
 fn checked(kind: Kind, typed: &str) -> Result<String, TypeProblem> {

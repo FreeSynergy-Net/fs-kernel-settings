@@ -2,10 +2,10 @@
 //! the new codes' parameters (KB1); health is in `store_health.rs`. `index_step_ok` (KB3) is in `store_index.rs`.
 mod support;
 
-use fs_kernel_types::coded::{Coded, ErrorCode};
 use fs_kernel_settings::{
     InstanceStore, LockChange, MemoryStore, Place, Raw, Scope, SettingCode, SettingsStore, Stampd,
 };
+use fs_kernel_types::coded::{Coded, ErrorCode};
 use support::{clock, iri, key, name, number, str_raw, style, text};
 
 fn who(by: &str) -> Stampd {

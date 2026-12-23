@@ -15,7 +15,9 @@ schema = { type = "boolean", default = true }
 group = "view"
 "#;
 
-fn parse(t: &str) -> Result<CatalogFile, fs_kernel_settings::Coded<fs_kernel_settings::SettingCode>> {
+fn parse(
+    t: &str,
+) -> Result<CatalogFile, fs_kernel_settings::Coded<fs_kernel_settings::SettingCode>> {
     CatalogFile::parse(t, "settings.toml")
 }
 
@@ -34,7 +36,11 @@ fn cause(t: &str) -> (&'static str, Option<String>) {
 #[test]
 fn the_file_gives_the_declarations() {
     let f = parse(FILE).unwrap();
-    let names: Vec<_> = f.owners().iter().map(fs_kernel_settings::Owner::name).collect();
+    let names: Vec<_> = f
+        .owners()
+        .iter()
+        .map(fs_kernel_settings::Owner::name)
+        .collect();
     assert_eq!(names, ["mcp", "open", "rpc"]);
     let list = f.declarations().unwrap();
     assert_eq!(list.len(), 7);
@@ -49,7 +55,13 @@ fn the_file_gives_the_declarations() {
     assert_eq!(by("fs.open.language").kind, Kind::Language);
     assert_eq!(by("fs.open.title").kind, Kind::Text { max_chars: 40 });
     assert_eq!(by("fs.open.title").group.as_str(), "open");
-    assert_eq!(fs_kernel_settings::Catalog::of(list).unwrap().iter().count(), 7);
+    assert_eq!(
+        fs_kernel_settings::Catalog::of(list)
+            .unwrap()
+            .iter()
+            .count(),
+        7
+    );
 }
 
 #[test]

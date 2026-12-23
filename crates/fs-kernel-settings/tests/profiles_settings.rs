@@ -154,7 +154,8 @@ fn k40_save_in_active_profile() {
         part.values.get(&key(STYLE)),
         Some(&Raw::Str("craft".to_owned()))
     );
-    let base = fs_kernel_settings::SettingsStore::profile(&store, &Scope::General, Place::Profile, 0);
+    let base =
+        fs_kernel_settings::SettingsStore::profile(&store, &Scope::General, Place::Profile, 0);
     assert_eq!(
         base.values.get(&key(STYLE)),
         Some(&Raw::Str("calm".to_owned()))

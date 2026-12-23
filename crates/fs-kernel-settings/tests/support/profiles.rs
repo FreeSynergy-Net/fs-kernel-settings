@@ -7,12 +7,12 @@ use std::sync::{Arc, Mutex};
 
 use fs_kernel_interfaces::module::{Actor, Caller, Context, Refusal, Value};
 use fs_kernel_interfaces::object::{Node, ProfileRef, ProfileSubject, Registry};
-use fs_kernel_types::{BasicValue, PersonArt, PersonRef, Reference};
 use fs_kernel_settings::{Catalog, Declares};
 use fs_kernel_settings::{
     LockProfiles, MemoryRecords, NoShipped, PROFILE_KIND, ProfileRecords, ProfileStore, RunSubject,
     SettingsSubject, ShellSettings, ShippedProfiles,
 };
+use fs_kernel_types::{BasicValue, PersonArt, PersonRef, Reference};
 
 pub struct Source {
     pub nodes: Mutex<Vec<Node>>,

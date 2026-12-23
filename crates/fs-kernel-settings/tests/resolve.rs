@@ -3,11 +3,11 @@ mod support;
 
 use std::collections::BTreeMap;
 
-use fs_kernel_types::{BasicValue, Language};
 use fs_kernel_settings::{
     Declares, Effective, Instance, LANGUAGE, Layer, Lock, Raw, STYLE, Snapshot, Sources, Value,
     person_choice, resolve,
 };
+use fs_kernel_types::{BasicValue, Language};
 use support::{choice, key, name, shell, text};
 
 fn snap(items: &[(&str, &str, Raw)]) -> Snapshot {

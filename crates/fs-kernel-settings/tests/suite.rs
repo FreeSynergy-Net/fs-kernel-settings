@@ -3,8 +3,8 @@ mod support;
 
 use std::collections::HashSet;
 
-use fs_kernel_types::coded::{ErrorCode, message_key};
 use fs_kernel_settings::{OwnerKind, SettingCode};
+use fs_kernel_types::coded::{ErrorCode, message_key};
 
 /// K26 (setting part): every code once, kebab names unique, message key = prefix and name.
 #[test]
@@ -217,7 +217,10 @@ mod with_suite {
             fs_kernel_settings::REFRESH,
             fs_kernel_settings::WEEK_START,
         ] {
-            assert!(fs_kernel_settings::ShellSettings::key(which).is_ok(), "{which:?}");
+            assert!(
+                fs_kernel_settings::ShellSettings::key(which).is_ok(),
+                "{which:?}"
+            );
         }
     }
 }
