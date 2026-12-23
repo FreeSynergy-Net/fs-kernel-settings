@@ -1,8 +1,7 @@
 //! Where values are kept ([`SettingsStore`]) and where the system's values come from ([`SystemSource`]).
 //!
 //! Pattern: Strategy. Standard store: the settings service (database, over the contract `settings`; its adapters live in
-//! `fs-settings-rpc` and the program `fs-settings`); test store: [`crate::MemoryStore`]; the old file store
-//! (`XdgFiles`, feature `xdg-files`) stays until the lift removes it. Standard system source: in the shell
+//! `fs-settings-rpc` and the program `fs-settings`); test store: [`crate::MemoryStore`]. Standard system source: in the shell
 //! (fs-components-app), over the language chain of ADR 0057 and the portal (draft O8); here only [`NoSystem`].
 
 use std::collections::BTreeMap;

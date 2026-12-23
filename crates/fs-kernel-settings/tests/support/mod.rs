@@ -3,16 +3,10 @@
 
 pub mod write;
 
-#[cfg(feature = "xdg-files")]
-use std::ffi::OsString;
 use std::path::Path;
-#[cfg(feature = "xdg-files")]
-use std::path::PathBuf;
 use std::sync::Arc;
 
 use fs_kernel_types::coded::{Coded, ErrorCode, Param};
-#[cfg(feature = "xdg-files")]
-use fs_kernel_settings::XdgFiles;
 use fs_kernel_settings::{
     Catalog, Declares, GroupId, Kind, MemoryStore, NoSystem, Owner, OwnerKind, ProgramName, Raw,
     STYLE, SettingCode, SettingKey, Settings, ShellSettings, Value,
@@ -98,34 +92,12 @@ pub fn clock() -> fs_kernel_types::Utc {
     fs_kernel_types::Utc::from_millis(1_700_000_000_123)
 }
 
-/// The argument form of `XdgFiles::new` (an optional variable).
-#[cfg(feature = "xdg-files")]
-#[allow(clippy::unnecessary_wraps)]
-pub fn os(p: &Path) -> Option<OsString> {
-    Some(p.as_os_str().to_owned())
-}
 
-/// The files of `prog` in a temp folder (config, state, home all below it); no real variable is read.
-#[cfg(feature = "xdg-files")]
-pub fn files(root: &Path, prog: &str) -> XdgFiles {
-    XdgFiles::new(
-        program(prog),
-        os(&root.join("cfg")),
-        os(&root.join("state")),
-        os(root),
-        os(&root.join("etc")),
-    )
-}
 
 pub fn tmp() -> tempfile::TempDir {
     tempfile::tempdir().unwrap()
 }
 
-#[cfg(feature = "xdg-files")]
-pub fn general(root: &Path) -> PathBuf {
-    // joined part by part: a text with `/` in it gives mixed separators on Windows when shown as text
-    root.join("cfg").join("freesynergy").join("settings.toml")
-}
 
 pub fn put(path: &Path, text: &str) {
     std::fs::create_dir_all(path.parent().unwrap()).unwrap();
@@ -140,16 +112,6 @@ pub fn str_raw(v: &str) -> Raw {
     Raw::Str(v.to_owned())
 }
 
-/// A program's settings over the files below `root`.
-#[cfg(feature = "xdg-files")]
-pub fn open_files(root: &Path, n: &str) -> fs_kernel_settings::Settings {
-    fs_kernel_settings::Settings::open(
-        program(n),
-        catalog(n),
-        Arc::new(files(root, n)),
-        Arc::new(fs_kernel_settings::NoSystem),
-    )
-}
 
 /// The id of the named profile `n` of `s`.
 pub fn profile_id(s: &fs_kernel_settings::Settings, n: &str) -> u64 {

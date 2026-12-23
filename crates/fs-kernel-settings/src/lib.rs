@@ -48,12 +48,6 @@ mod decision_kit_tests;
 mod declare;
 mod declared_kind;
 mod declared_texts;
-#[cfg(feature = "xdg-files")]
-mod files;
-#[cfg(feature = "xdg-files")]
-mod files_index;
-#[cfg(feature = "xdg-files")]
-mod files_write;
 mod index_step;
 mod known_rules;
 mod layer;
@@ -98,8 +92,6 @@ pub use codes::{SettingCode, keys};
 pub use declare::{Catalog, Declaration, Declares, Place};
 pub use declared_kind::DeclaredKind;
 pub use declared_texts::SettingText;
-#[cfg(feature = "xdg-files")]
-pub use files::XdgFiles;
 pub use fs_kernel_types::coded::Coded;
 pub use index_step::index_step_ok;
 pub use known_rules::KnownRules;
