@@ -461,12 +461,12 @@ version = "0.17.0"
 dependencies = [
  "async-trait",
  "fs-components-mf2",
- "fs-components-words",
  "fs-conformance",
  "fs-kernel-decision",
  "fs-kernel-interfaces",
  "fs-kernel-registry",
  "fs-kernel-types",
+ "fs-kernel-words",
  "jsonschema",
  "serde",
  "serde_json",
@@ -524,6 +524,15 @@ checksum = "c4b255bd7ceb1c10b1965fa37eeee1d7517a76ecff4325579deb3b502d0a153a"
 dependencies = [
  "async-trait",
  "fs-kernel-types",
+]
+
+[[package]]
+name = "fs-kernel-words"
+version = "0.17.0"
+dependencies = [
+ "fs-kernel-types",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
