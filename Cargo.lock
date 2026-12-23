@@ -383,24 +383,24 @@ dependencies = [
 
 [[package]]
 name = "fs-kernel-decision"
-version = "0.8.6"
+version = "0.8.8"
 source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
-checksum = "060838641f09bf7fdc4574ff534070c49db5f87b48ab6cccc2782203fdb01069"
+checksum = "9696ff2213184d5a721f88a3853fed5788118bb4006d074e4237c3316760170b"
 dependencies = [
  "async-trait",
- "fs-conformance",
  "fs-kernel-registry",
- "fs-types",
+ "fs-kernel-types",
+ "fs-kernel-types-conformance",
 ]
 
 [[package]]
 name = "fs-kernel-formats"
-version = "0.8.6"
+version = "0.8.7"
 source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
-checksum = "26245a50a13a46de3884b9287814bbe7cbeb40134c10c52c02198446e72d1fef"
+checksum = "09e0e0eacdfbd3d9806b531aa30cb5d15b908d06e8b0d5fde54732080173f48f"
 dependencies = [
  "fs-kernel-registry",
- "fs-types",
+ "fs-kernel-types",
 ]
 
 [[package]]
@@ -423,7 +423,9 @@ dependencies = [
 
 [[package]]
 name = "fs-kernel-mf2"
-version = "0.17.0"
+version = "0.17.1"
+source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
+checksum = "71d4602a888fa7a465b7c9c533931b7f82ee84762c6eb5f2331992e6619ee0a4"
 dependencies = [
  "fs-kernel-types",
  "fs-kernel-words",
@@ -515,7 +517,9 @@ dependencies = [
 
 [[package]]
 name = "fs-kernel-words"
-version = "0.17.0"
+version = "0.17.1"
+source = "registry+https://github.com/FreeSynergy-Net/fs-crates"
+checksum = "9ace997405f51ac067f511ee000e0c40653c3a2568b84ef84faede0adf830489"
 dependencies = [
  "fs-kernel-types",
  "serde",
@@ -2068,18 +2072,18 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6"
 dependencies = [
  "thiserror-impl",
 ]
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1"
 dependencies = [
  "proc-macro2",
  "quote",
