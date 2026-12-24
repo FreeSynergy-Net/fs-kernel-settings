@@ -3,7 +3,7 @@
 //! Pattern: Command Handler – the filtering is [`ScopedView::of`]; this handler answers it without a
 //! ruling ([`Unasked`]); `answer(key)` is `answer_for(None, key)` (the one handler of `fs_components_commands::standard::SETTINGS` (the literal is checked against it in `fs-components-app`); the host calls it, the shell never draws).
 //! The scaffold only DELIVERS: no widget, nothing shown, nothing stored. The form `settings` (Forms) draws the view; a
-//! change goes through `fs-settings`, never through this type.
+//! change goes through `fs-kernel-settings`, never through this type.
 //!
 //! The parameter `key` (optional, a declared setting or a group id):
 //! - none: every group;

@@ -1,4 +1,4 @@
-//! P1 of "Aussehen in fs-settings": `enum-from = "resource:<art>"` and `ChoiceSource` (Pattern: Strategy). Counter-probe GA:
+//! P1 of "Aussehen in fs-kernel-settings": `enum-from = "resource:<art>"` and `ChoiceSource` (Pattern: Strategy). Counter-probe GA:
 //! an unknown source never becomes "the default only"; an empty list does.
 mod support;
 

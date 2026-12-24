@@ -30,7 +30,7 @@ reason_codes!(
     RULES_NOT_KNOWN = "settings.rules-not-known",
 );
 
-/// Pattern: Value Object – a problem kind of fs-settings as data: its key and its status.
+/// Pattern: Value Object – a problem kind of fs-kernel-settings as data: its key and its status.
 pub(crate) struct SettingProblem {
     key: &'static str,
     status: Status,

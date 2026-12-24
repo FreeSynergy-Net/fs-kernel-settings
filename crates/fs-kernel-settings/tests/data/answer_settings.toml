@@ -21,7 +21,7 @@ place = "device"
 human-only = true
 
 # The look. The lists of names are NOT here: `enum-from` names the source, the reader fills the list when it is handed the source
-# (`CatalogFile::fill`, ChoiceSource of fs-settings). The default stands first, then the names of the source; an empty source offers only the default.
+# (`CatalogFile::fill`, ChoiceSource of fs-kernel-settings). The default stands first, then the names of the source; an empty source offers only the default.
 # `color-scheme` is no resource of the registry: a fixed list of three words.
 
 [[setting]]
